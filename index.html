@@ -1,0 +1,54 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Kof em prática • Guia de estudos</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#172f29;font:16px/1.5 system-ui}main,nav{width:min(1100px,92%);margin:auto}nav,section,summary,label,footer,.row{display:flex;align-items:center;gap:16px}nav{height:82px}b{font-size:21px;letter-spacing:-1px}nav a:first-of-type,summary small{margin-left:auto}a{color:inherit;text-underline-offset:4px}nav a,footer{font-size:14px}section{position:relative;overflow:hidden;background:#103e35;color:white;padding:44px;border-radius:24px;justify-content:space-between}section>div{z-index:1}svg{position:absolute;width:480px;right:-35px;transform:rotate(-12deg)}small,em{font: bold 13px monospace}em{color:#ccfa79;letter-spacing:2px}h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.06em;line-height:1;margin:16px 0}p{color:#c3dcd4;margin:14px 0 26px}button,input{font:inherit;border-radius:12px;border:1px solid #d7ded9;padding:12px 16px}button{background:#ccfa79;font-weight:650;cursor:pointer;color:#17372a;border:0}button:hover{background:white}.row{justify-content:space-between;margin:30px 0 16px}progress{width:100%;accent-color:#207157;height:12px}details{background:white;border:1px solid #dfe4dc;border-radius:15px;margin:9px 0;overflow:hidden}summary{cursor:pointer;padding:18px 22px;font-weight:650;list-style:none}summary:after{content:'+';font-size:22px}details[open] summary:after{content:'−'}summary:hover,details[open] summary{background:#edf4e6}summary span{background:#eff1ec;border-radius:9px;font:bold 16px monospace;padding:10px}summary small{white-space:nowrap;color:#57706a}label{padding:12px 24px;border-top:1px solid #edf0eb}label a{flex:1;text-decoration:none}label a:hover{text-decoration:underline}label a:after{content:' ↗';color:#43806a}input[type=checkbox]{accent-color:#146348;width:20px;height:20px;cursor:pointer}input:checked+a{color:#677c72;text-decoration:line-through}footer{padding:30px 0;flex-wrap:wrap}h2{margin:0;letter-spacing:-1px}#status{font-size:14px}
+@media(max-width:760px){svg{opacity:.13}section{padding:26px}.row{align-items:stretch;flex-direction:column;gap:8px}nav{gap:10px}nav a{font-size:12px}summary,label{padding:14px 10px;gap:9px}summary span{padding:6px}b{font-size:18px}}
+</style>
+<nav><b>〈/〉 Kof em prática</b><a href="https://koflang.github.io/">Kof ↗</a><a href="https://github.com/lunalully/curso-completo-de-kof">GitHub ↗</a></nav>
+<main><section><div><em>GUIA DE ESTUDOS • PT-BR</em><h1>Aprenda Kof</h1><p>16 módulos para ir do primeiro programa ao deploy.</p><button id=go>Começar agora →</button></div>
+<svg viewBox="0 0 440 360" aria-hidden="true"><defs><pattern id=g width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#508575"/></pattern><path id=k d="M105 65H161V145L236 65H310L208 169L315 292H239L161 198V292H105Z"/></defs><rect width="100%" height="100%" fill="url(#g)"/><g stroke="#90cd98" fill="#103e35"><use href="#k" x="36" y="36"/><use href="#k" x="24" y="24"/><use href="#k" x="12" y="12"/><use href="#k" fill="#ccfa79"/></g></svg></section>
+<div class=row><strong id=status></strong><small id=hint>Progresso salvo neste navegador</small></div><progress max=85 value=0 aria-label="Progresso"></progress>
+<div class=row><h2>Trilha de estudos</h2><input type=search id=q placeholder="Buscar módulo ou aula" aria-label="Buscar módulo ou aula"></div>
+<div id=list></div><footer>Guia independente • Aulas de <a href="https://github.com/lunalully/curso-completo-de-kof">lunalully</a><a href="https://github.com/lunalully/curso-completo-de-kof/tree/main/projetos">Projetos ↗</a><a href="https://github.com/lunalully/curso-completo-de-kof/tree/main/exemplos">Exemplos ↗</a></footer></main>
+<script>
+const data=[["00-fundamentos",[["01-introducao.md","Fundamentos de Kof"],["02-sintaxe-e-tipos.md","Sintaxe e Tipos"],["03-controle-de-fluxo.md","Controle de Fluxo"],["04-funcoes-e-lambdas.md","Funções e Lambdas"],["05-classes-records.md","Classes, Records e Interfaces"],["06-colecoes.md","Coleções"],["07-erros.md","Erros e Exceções"],["08-json-io.md","JSON e kof.io"],["exercicios.md","Exercícios"]]],["01-algoritmos",[["00-intro.md","Algoritmos"],["02-busca.md","Busca"],["03-ordenacao.md","Ordenação"],["04-recursao.md","Recursão"],["05-complexidade.md","Complexidade (Big-O)"],["exercicios.md","Exercícios"]]],["02-estruturas-de-dados",[["00-intro.md","Estruturas de Dados"],["01-arrays.md","Arrays"],["02-lista.md","List\\<T\\>"],["03-pilha.md","Pilha (LIFO)"],["04-fila.md","Fila (FIFO)"],["05-grafos.md","Grafos"],["06-hash.md","Tabela Hash e Map"],["exercicios.md","Exercícios"]]],["03-banco-de-dados",[["01-sql.md","Fundamentos de SQL"],["02-kof-db.md","A API kof.db"],["03-transacoes.md","Transações"],["04-crud-web.md","CRUD + API Web"],["exercicios.md","Exercícios"]]],["04-seguranca",[["01-senhas.md","Senhas"],["02-crypto.md","Criptografia"],["03-jwt.md","JWT"],["04-segredos.md","Segredos e Logs"],["05-auth-web.md","Autenticação e Autorização Web"],["exercicios.md","Exercícios"]]],["05-redes",[["01-modelo.md","Modelo TCP/IP"],["02-http.md","HTTP"],["03-sockets.md","Sockets (o que a plataforma abstrai)"],["04-concorrencia.md","Concorrência com spawn"],["exercicios.md","Exercícios"]]],["06-http-servidores",[["01-web-app.md","web.app() — Rotas e API"],["02-middleware.md","Middleware"],["03-rest.md","REST"],["04-projeto-completo.md","Projeto Completo"],["exercicios.md","Exercícios"]]],["07-frontend",[["01-cores-temas.md","Color, Palette e Theme"],["02-widgets.md","Widgets: Window, Label, Button, Input"],["03-layout.md","Layout: Column, Row, View, Style"],["04-kofjs.md","KofJS e o fluxo web"],["exercicios.md","Exercícios"]]],["08-boas-praticas",[["01-filosofia.md","Filosofia: como pensar em Kof"],["02-idioms.md","Idioms"],["03-anti-patterns.md","Anti-patterns"],["04-testes.md","Testes"],["05-configuracao.md","Configuração (kof.config)"],["06-logging.md","Logging (kof.log)"],["exercicios.md","Exercícios"]]],["09-ciberseguranca",[["01-fundamentos.md","Fundamentos de Segurança"],["02-owasp-top10.md","OWASP Top 10 mapeado para Kof"],["03-crypto-aplicada.md","Criptografia Aplicada"],["04-identidade.md","Identidade: Autenticação e Autorização"],["05-hardening.md","Hardening"],["06-secure-coding.md","Secure Coding"],["07-pentest.md","Pentest: atacando seu próprio código"],["08-auditoria.md","Auditoria"],["09-labs.md","Laboratórios (hands-on)"],["exercicios.md","Exercícios (consolidado)"]]],["10-ciencia-de-dados",[["01-estatistica.md","Estatística Descritiva"],["02-correlacao-regressao-knn.md","Aula 2 a 5 — Correlação, Regressão, Normalização, k-NN"],["exercicios.md","Exercícios"]]],["11-testes-unitarios",[["01-fundamentos.md","Fundamentos"],["02-casos.md","Casos de borda e valores limite"],["03-organizacao.md","Organização de suítes"],["04-tdd.md","TDD (Red-Green-Refactor)"],["exercicios.md","Exercícios"]]],["12-debugger",[["01-mentalidade.md","Mentalidade de depuração"],["02-cli.md","kof debug (servidor DAP)"],["03-runtime.md","Erros de runtime"],["04-ferramentas.md","Ferramentas da plataforma"],["exercicios.md","Exercícios"]]],["13-microservicos",[["01-aulas.md","Aulas — conceitos e comunicação"],["exercicios.md","Exercícios"]]],["14-arquitetura",[["01-aulas.md","Aulas"],["exercicios.md","Exercícios"]]],["15-devops",[["01-aulas.md","Aulas"],["exercicios.md","Exercícios"]]]],names='Fundamentos|Algoritmos|Estruturas de dados|Banco de dados|Segurança|Redes|HTTP e servidores|Frontend|Boas práticas|Cibersegurança|Ciência de dados|Testes unitários|Depuração|Microsserviços|Arquitetura|DevOps'.split('|')
+const $=s=>document.querySelector(s),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+let done=new Set()
+try{done=new Set(JSON.parse(localStorage.kof1||'[]'))}catch{}
+function update(){
+let count=done.size
+$('progress').value=count
+$('#status').textContent=count+' de 85 leituras concluídas • '+Math.round(count/85*100)+'%'
+$('#go').textContent=count===85?'Revisar trilha ↗':count?'Continuar estudos ↗':'Começar agora ↗'
+document.querySelectorAll('details').forEach(d=>d.querySelector('small').textContent=d.querySelectorAll(':checked').length+' / '+d.querySelectorAll('input').length)
+}
+function render(){
+let term=norm($('#q').value.trim())
+$('#list').replaceChildren()
+data.forEach(([dir,files],i)=>{
+let d=document.createElement('details'),title=dir.slice(0,2)+' '+names[i]
+d.innerHTML='<summary><span>'+dir.slice(0,2)+'</span>'+names[i]+'<small></small></summary>'
+d.open=!!term||i===0
+let matched=false
+files.forEach(([f,t])=>{
+let id=dir+'/'+f,l=document.createElement('label')
+l.hidden=!norm(title+' '+t+' '+f).includes(term)
+if(l.hidden)l.style.display='none'
+else matched=true
+l.innerHTML='<input type=checkbox><a target="_blank" rel="noopener"></a>'
+let [c,a]=l.children
+a.href='https://github.com/lunalully/curso-completo-de-kof/blob/main/'+id
+a.textContent=t
+c.checked=done.has(id)
+c.setAttribute('aria-label','Concluir '+t)
+c.onchange=()=>{c.checked?done.add(id):done.delete(id);try{localStorage.kof1=JSON.stringify([...done])}catch{$('#hint').textContent='Progresso temporário'}update()}
+d.append(l)
+})
+if(matched)$('#list').append(d)
+})
+if(!$('#list').children.length)$('#list').textContent='Nenhuma aula encontrada. Tente outro termo.'
+update()
+}
+$('#q').oninput=render
+$('#go').onclick=()=>{$('#q').value='';render();let a=$('input:not(:checked)[type=checkbox]+a')||$('label a');a.closest('details').open=true;a.scrollIntoView({block:'center'});a.click()}
+render()
+</script></html>
